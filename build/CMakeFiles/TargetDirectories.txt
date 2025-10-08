@@ -1,0 +1,5 @@
+C:/Users/User/Desktop/Projeto/bidu/MP3Player/build/CMakeFiles/mp3player.dir
+C:/Users/User/Desktop/Projeto/bidu/MP3Player/build/CMakeFiles/edit_cache.dir
+C:/Users/User/Desktop/Projeto/bidu/MP3Player/build/CMakeFiles/rebuild_cache.dir
+C:/Users/User/Desktop/Projeto/bidu/MP3Player/build/CMakeFiles/mp3player_autogen_timestamp_deps.dir
+C:/Users/User/Desktop/Projeto/bidu/MP3Player/build/CMakeFiles/mp3player_autogen.dir

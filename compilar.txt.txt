@@ -1,0 +1,6 @@
+cd /c/Users/User/Desktop/Projeto/bidu/MP3Player
+rm -rf build
+mkdir build
+cd build
+cmake .. -G "MSYS Makefiles"
+cmake --build .
